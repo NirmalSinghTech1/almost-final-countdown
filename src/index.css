@@ -1,2 +1,13 @@
 @import url('https://fonts.googleapis.com/css2?family=Handjet:wght,ELSH@100..900,2&family=Quicksand:wght@300..700&display=swap');
 @import "tailwindcss";
+
+@keyframes slideIn {
+    0% {
+        transform: translateY(-15%);
+        opacity: 0;
+    }
+    100% {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
